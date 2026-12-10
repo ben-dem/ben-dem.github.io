@@ -7,12 +7,12 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "My blog"
+title                    : "Benoît de Menthière"
 title_separator          : "-"
-description              : &description "Passionate about new technology especially machine learning, I like to implement state of the art research paper to solve real world problem. Currently intern at Schlumberger Houston until 12/2019, I remain open to any opportunity for the future"
-url                      : https://bensdm.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "AI & data engineer in Paris. LLM systems, RAG, agents and data platforms in production. Looking for a co-founder to start a company in 2027."
+url                      : https://ben-dem.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "bensdm/bensdm.github.io"
+repository               : "ben-dem/ben-dem.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -81,9 +81,9 @@ analytics:
 author:
   name             : "Benoît de Menthière"
   avatar           : "pp4.png"
-  bio              : "Datascientist"
-  location         : "Houston, TX"
-  employer         : "Schlumberger"
+  bio              : "AI & Data Engineer · LLM systems, RAG, agents, data platforms · Building a company in 2027"
+  location         : "Paris, France"
+  employer         :
   pubmed           :
   googlescholar    :
   email            : "b.sdementhiere@gmail.com"
@@ -95,7 +95,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "bensdm"
+  github           : "ben-dem"
   google_plus      :
   keybase          :
   instagram        :
