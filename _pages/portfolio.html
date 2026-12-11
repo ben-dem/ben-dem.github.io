@@ -1,14 +1,21 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Projects"
 permalink: /portfolio/
 author_profile: true
 ---
 
 {% include base_path %}
 
-
-{% for post in site.portfolio %}
+{% assign featured = site.portfolio | where: "featured", true | sort: "order" %}
+{% for post in featured %}
   {% include archive-single.html %}
 {% endfor %}
 
+<h2 class="archive__subtitle">Student projects (2018–2019)</h2>
+
+{% for post in site.portfolio %}
+  {% unless post.featured %}
+    {% include archive-single.html %}
+  {% endunless %}
+{% endfor %}

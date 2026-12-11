@@ -7,9 +7,9 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "My blog"
+title                    : "Benoît de Menthière"
 title_separator          : "-"
-description              : &description "Passionate about new technology especially machine learning, I like to implement state of the art research paper to solve real world problem. Currently intern at Schlumberger Houston until 12/2019, I remain open to any opportunity for the future"
+description              : &description "AI & data engineer in Paris. LLM systems, RAG, agents and data platforms in production. Looking for a co-founder to start a company in 2027."
 url                      : https://ben-dem.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ben-dem/ben-dem.github.io"
@@ -81,9 +81,9 @@ analytics:
 author:
   name             : "Benoît de Menthière"
   avatar           : "profile-2026.jpg"
-  bio              : "Datascientist"
-  location         : "Houston, TX"
-  employer         : "Schlumberger"
+  bio              : "AI & Data Engineer · LLM systems, RAG, agents, data platforms · Building a company in 2027"
+  location         : "Paris, France"
+  employer         :
   pubmed           :
   googlescholar    :
   email            : "b.sdementhiere@gmail.com"
