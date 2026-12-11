@@ -10,9 +10,9 @@ locale                   : "en-US"
 title                    : "My blog"
 title_separator          : "-"
 description              : &description "Passionate about new technology especially machine learning, I like to implement state of the art research paper to solve real world problem. Currently intern at Schlumberger Houston until 12/2019, I remain open to any opportunity for the future"
-url                      : https://bensdm.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://ben-dem.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "bensdm/bensdm.github.io"
+repository               : "ben-dem/ben-dem.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -95,7 +95,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "bensdm"
+  github           : "ben-dem"
   google_plus      :
   keybase          :
   instagram        :
